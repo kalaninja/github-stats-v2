@@ -134,10 +134,10 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #dea584; 
-  width: 87.382%;
+  width: 87.372%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 2.395%;
+  width: 2.398%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
   width: 2.068%;
@@ -155,7 +155,7 @@ div.ellipsis {
   width: 0.850%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 0.768%;
+  width: 0.777%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.477%;
@@ -266,7 +266,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">87.38%</span>
+  <span class="percent">87.37%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -378,7 +378,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">0.77%</span>
+  <span class="percent">0.78%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
